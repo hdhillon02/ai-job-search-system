@@ -19,7 +19,7 @@ flowchart LR
 1. **Overnight**, a scheduled Claude run scans job alert emails (read-only), about 190 company job boards and VC job boards.
 2. It **checks** each role is open on the company's own site, then drops anything that breaks your rules (pay floor, location, contract, and so on).
 3. It **scores** the rest from 0 to 100 and tiers them (A, B, Crossover, Manual review).
-4. It **builds a kit** for at least 15 roles a day, each on its own Notion page.
+4. It **builds a kit** for a shortlist of roles, each on its own Notion page.
 5. You **apply** and check boxes. The next run reads your checkmarks and updates your tracker.
 6. Once a week, `/weekly` reports what's turning into interviews and suggests rule changes. You approve each one.
 
