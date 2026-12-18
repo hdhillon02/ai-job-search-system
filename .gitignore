@@ -1,0 +1,11 @@
+# Your real job search data. Keep it out of any public copy.
+applications/*
+!applications/.gitkeep
+queue/*
+!queue/.gitkeep
+cloud-kit/
+interview-notes.md
+.venv/
+__pycache__/
+.DS_Store
+*.pdf

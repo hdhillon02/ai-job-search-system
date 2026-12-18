@@ -1,0 +1,38 @@
+{
+  "name": "Alex Rivera",
+  "pdf_title": "Alex Rivera Resume",
+  "contact": {
+    "location": "San Francisco, CA",
+    "email": "alex@example.com",
+    "links": [
+      {"url": "https://www.linkedin.com/in/example", "label": "linkedin.com/in/example"},
+      {"url": "https://example.com/portfolio", "label": "Portfolio"}
+    ]
+  },
+  "summary": "Content marketer who grows audiences with clear, data-backed storytelling.",
+  "experience": [
+    {
+      "company": "Acme Co",
+      "title": "Content Marketing Manager",
+      "location": "San Francisco, CA",
+      "dates": "Jan 2023 – Present",
+      "bullets": [
+        "Grew the company blog from 10K to 40K monthly readers in 12 months",
+        "Launched a weekly newsletter that reached 8,000 subscribers",
+        "Ran monthly A/B tests on subject lines and formats, then turned the winners into a playbook"
+      ]
+    },
+    {
+      "company": "Example Studio",
+      "title": "Social Media Coordinator",
+      "location": "New York, NY",
+      "dates": "Jun 2021 – Dec 2022",
+      "bullets": [
+        "Managed Instagram and TikTok for 4 consumer brands",
+        "Produced 120+ short-form videos"
+      ]
+    }
+  ],
+  "education": ["Example University, May 2021: B.A. Communication"],
+  "skills": ["Social: Instagram, TikTok, LinkedIn, X", "Tools: Notion, Canva, CapCut, Google Analytics"]
+}
